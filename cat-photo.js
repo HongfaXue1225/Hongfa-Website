@@ -22,11 +22,12 @@
 
     // Leave the entire sentence readable when there is room around it.
     const paragraph = button.parentElement.getBoundingClientRect();
-    const anchor = Math.max(paragraph.top, innerHeight - paragraph.bottom) >= 174
+    const maxSize = 168;
+    const anchor = Math.max(paragraph.top, innerHeight - paragraph.bottom) >= maxSize + 32
       ? paragraph : trigger;
     const above = anchor.top;
     const below = innerHeight - anchor.bottom;
-    const size = Math.min(142, innerWidth - 32, Math.max(above, below) - 32);
+    const size = Math.min(maxSize, innerWidth - 32, Math.max(above, below) - 32);
     if (size <= 0) return close();
     const x = Math.max(16, Math.min(trigger.left + (trigger.width - size) / 2, innerWidth - size - 16));
     const y = above >= below ? anchor.top - size - 16 : anchor.bottom + 16;
