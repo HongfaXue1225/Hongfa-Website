@@ -10,7 +10,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
+<script defer src="cat-photo.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,7 +26,10 @@
 </header>
 <div class="layout">
 <aside class="profile">
-<img class="headshot" src="headshot.jpg" alt="Hongfa Ben Xue" width="138" height="138">
+<div class="headshot">
+  <img src="headshot.jpg" alt="Hongfa Ben Xue" width="138" height="138">
+  <img id="cat-photo" src="ben-and-cat.jpg" alt="Ben holding Audrey, his gray tabby with white paws" width="138" height="138" fetchpriority="low" hidden>
+</div>
 <h1>Hongfa “Ben” Xue</h1>
 <p class="role">Machine learning engineer</p>
 <p class="degree">Ph.D. in Computer Engineering<br>George Washington University</p>
@@ -46,7 +50,7 @@
 <p class="availability">Open to ML engineering roles and postdoctoral positions. <a href="mailto:hongfaxue1225@gmail.com">Get in touch</a></p>
 <p class="lead">I’m Ben, a machine learning engineer with over six years of industry experience. My work includes a voice assistant at Mapbox and tools for summarizing diagnostic reports at Ford.</p>
 <!-- EDIT PERSONAL INTERESTS -->
-<p>Outside of work, I enjoy spending time with my cat, drinking coffee, playing games, working out, and exploring San Francisco’s food culture.</p>
+<p>Outside of work, I enjoy spending time <button type="button" id="cat-toggle" aria-label="Photo with my cat, Audrey" aria-controls="cat-photo" aria-expanded="false" disabled>with my cat</button>, drinking coffee, playing games, working out, and exploring San Francisco’s food culture.</p>
 <div class="affiliations" aria-label="Previous industry experience">
 <span>Previously at</span>
 <b>Mapbox</b>
